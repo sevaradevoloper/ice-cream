@@ -1,0 +1,682 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    padding: 0;
+    margin: 0 auto;
+}
+.header{
+ background-color: rgba(242, 206, 218, 0.3); 
+}
+.header-container{
+    display: flex;
+    justify-content: space-between;
+     /* align-items: center;
+    left: 0;
+    right: 0;
+    top: 0;
+    padding: 20px;
+    position: fixed;
+    z-index: 100%;
+    backdrop-filter: blur(30px);
+    border: 1px solid gray; */
+}
+.navbar{
+    align-items: center;
+ margin-top: 25px;
+}
+.navbar a {
+font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+margin-left: 20px;
+ transition: .50s ease;
+ color: #150101;
+}
+.navbar :nth-child(1){
+    font-family: "Roboto";
+font-weight: 700;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #D23166;
+}
+.navbar a:hover{
+    color:#8b113a ;
+    padding-right: 25px;
+}
+.header-btn{
+    font-family: "Hind Madurai";
+font-weight: 700;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FAFAFA ;
+width: 165px;
+height: 49px;
+background-color: #D23166;
+border-radius: 5px;
+border: none;
+margin-top: 10px;
+ transition: .50s ease;
+}
+.header-btn:hover{
+    border: #8b113a solid 5px;
+    transition: .50s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.hero-list{
+    display: flex;
+    align-items: center;
+}
+.hero-img-box{
+position: relative;
+width: 600px;
+height: 600px;
+top: 100px;
+left: 300px;
+}
+.hero-img-one{
+    position: absolute;
+width: 500px;
+height: 500px;
+ top: -100px;
+ left: -100px;
+ z-index: 1;
+}
+.hero-img-two{
+    position: absolute;
+    bottom: 25px;
+    right: 50px;
+    z-index: 2;
+    transform: rotate(-4.79deg);
+}
+.hero-img-three{
+    position: relative;
+    top: 150px;
+    left: -10px;
+    width: 300px;
+    height: 300px;
+}
+.hero-img-four{
+    position: relative;
+    top: 200px;
+    right: 320px;
+}
+.hero-subject{
+   font-family: "Roboto";
+font-weight: 500;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 10%;
+ color:#0F0101;
+ margin-bottom: 20px;
+}
+.hero-title{
+    font-family: "Fredoka",One;
+font-weight: 400;
+font-size: 57.33px;
+line-height: 51px;
+letter-spacing: 0%;
+color: #0F0101;
+width: 600px;
+height:130px ;
+margin-bottom: 40px;
+}
+.hero-span{
+    color: #D23166;
+}
+.hero-text{
+    font-family: "Hind Madurai";
+font-weight: 400;
+font-size: 18px;
+line-height: 27px;
+letter-spacing: 0%;
+color: #0F0101;
+opacity: 0.6;
+margin-bottom: 30px;
+}
+.hero-btn{
+ font-family: "Hind Madurai";
+font-weight: 700;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FAFAFA ;
+padding: 20px 50px;
+background-color: #D23166;
+border-radius: 5px;
+border: none;
+margin-top: 10px;
+ transition: .50s ease;
+}
+.hero-btn:hover{
+    border: #8b113a solid 5px;
+    transition: .50s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.delivery-list{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.deliver-item{
+  text-align: center;
+ width: 250px;
+ height: 200px;
+ padding: 10px;
+}
+.deliver-item:hover{
+    border: #8b113a solid 5px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    background: #F2CEDA;
+}
+.delivery-img{
+    width: 50px;
+    height: 43px;
+    margin-bottom: 20px;
+}
+.delivery-title{
+    font-family: "Hind Madurai";
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+ margin-bottom: 20px;
+}
+.delivery-text{
+    font-family: "Hind Madurai";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #000000;
+opacity: 0.6;
+width: 198px;
+height: 35px;
+}
+.details{
+    background-color: #F8EDF0;
+}
+.details-list{
+    display: flex;
+    align-items: center;
+}
+.details-img-one{
+    position: relative;
+    top: 50px;
+    left: 100px;
+    width: 655px;
+    height: 656px;
+}
+.details-img-two{
+    position: relative;
+    top: -100px;
+   left: 250px;
+}
+.details-title{
+    font-family: "Hind Madurai";
+font-weight: 600;
+font-size: 44.2px;
+line-height: 51px;
+letter-spacing: 0%;
+color: #150101;
+width: 350px;
+height:10px ;
+margin-bottom: 100px;
+}
+.details-text{
+    font-family: "Roboto";
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #150101 ;
+opacity: 0.6;
+width: 442px;
+height: 58px;
+margin: 50px 0px;
+}
+.details-btn{
+ font-family: "Hind Madurai";
+font-weight: 700;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FAFAFA ;
+width: 165px;
+height: 49px;
+background-color: #D23166;
+border-radius: 5px;
+border: none;
+margin-top: 10px;
+ transition: .50s ease;
+}
+.details-btn:hover{
+    border: #8b113a solid 5px;
+    transition: .50s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.product-container{
+    padding-top: 100px;
+}
+.product-title{
+    font-family:" Hind Madurai";
+font-weight: 600;
+font-size: 44.2px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #150101;
+text-align: center;
+margin-bottom: 50px;
+}
+.product-navbar{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.product-navbar a {
+font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+margin-left: 25px;
+ transition: .50s ease;
+ color: #150101;
+}
+.product-navbar :nth-child(1){
+    font-family: "Roboto";
+font-weight: 500;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+text-decoration: #D64374 underline;
+}
+.product-navbar a:hover{
+    color:#8b113a ;
+    padding-right: 25px;
+}
+.product-list{
+    display: flex;
+    align-items: center;
+}
+.product-img{
+    width: 580px;
+    height: 415px;
+}
+.product-title-name{
+    font-family: Hind Madurai;
+font-weight: 700;
+font-size: 26px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+margin-bottom: 25px;
+}
+.product-text{
+    font-family: "Roboto";
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #000000;
+opacity: 0.7;
+margin-bottom: 30px;
+width:454px;
+height: 67px;
+}
+.product-text-name{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 26px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+}
+.product-cost{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+text-decoration: line-through;
+color: #000000;
+opacity: 0.7;
+text-decoration: line-through;
+margin-bottom: 25px;
+}
+.product-btn{
+    font-family: "Hind Madurai";
+font-weight: 700;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FAFAFA ;
+padding: 20px 50px;
+background-color: #D23166;
+border-radius: 5px;
+border: none;
+margin-top: 10px;
+ transition: .50s ease;
+}
+.product-btn:hover{
+    border: #8b113a solid 5px;
+    transition: .50s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.testimonials-container{
+    padding-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.testimonials-box{
+    width: 250px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.testimonials-title{
+   font-family: "Roboto";
+font-weight: 500;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+margin-bottom: 10px;
+}
+.testimonials-text{
+    font-family:" Roboto";
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+opacity: 0.7;
+}
+.testimonials-image{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.testimonials-comment{
+    font-family: "Roboto";
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #000000;
+opacity: 0.7;
+width: 322px;
+margin-bottom: 50px;
+}
+.quote{
+    font-weight: bold;
+    color: #F6762C;
+    width: 10px;
+}
+.slideshow-container{
+   align-items: center;
+   left: 50px;
+}
+.slideshow-img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+.slideshow-img-one{
+    border-radius: 50%;
+    border: 1px  solid#D64374;
+    width: 60px;
+    height: 60px;
+}
+.prev{
+    color: #D64374;
+    opacity: 0.5;
+    cursor: pointer;
+}
+.next{
+    color: #D64374;
+    cursor: pointer;
+}
+.download{
+    background-color: #F8EDF0;
+    margin-bottom: 150px;
+    height: 600px;
+}
+.download-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.download-img{
+   margin-top: 50px;
+   border-radius: 50px;
+} 
+.download-title{
+    font-family:" Roboto";
+font-weight: 500;
+font-size: 44.2px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+margin-bottom: 25px;
+}
+ .download-text{
+    font-family: "Roboto";
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 1%;
+color: #000000;
+opacity: 0.7;
+width: 600px;
+height: 60px;
+margin-bottom: 25px;
+}
+.download-inner{
+    margin-bottom: 25px;
+}
+ .download-span{
+    display: block;
+    line-height: 60px;
+    font-family:" Roboto";
+font-weight: 400;
+font-size: 22px;
+letter-spacing: 0%;
+color: #000000;
+cursor: pointer;
+}
+.download-link{
+    margin: 15px;
+    padding: 10px;
+    background-color: #FFFFFF;
+    border-radius: 3px;
+    width: 30px;
+    height: 30px;
+}
+.download-link:hover{
+    border: #8b113a solid 1px;
+    transition: .3s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.download-span:hover{
+    transition: .3s ease;
+    color: #8b113a;
+}
+.contact-container{
+    padding: 50px;
+    text-align: center;
+    line-height: 200px;
+}
+.contact-title{
+   font-family: 'Roboto';
+font-weight: 500;
+font-size: 44px;
+line-height: 100%;
+letter-spacing: 0%;
+margin: 0 auto;
+ color: #000000;
+ width: 500px;   
+}
+.email{
+ font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+opacity: 0.6;
+width: 500px;
+height: 74px;
+border: none;
+}
+.send{
+   font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+width: 137px;
+height: 74px;
+background-color: #D64374; 
+border-radius: 5px;
+border: none;
+}
+.send:hover{
+     border: #8b113a solid 1px;
+    transition: .3s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.email:hover{
+     border: #8b113a solid 1px;
+    transition: .3s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.footer{
+    background-color:#0A0808 ;
+   padding-top: 50px;
+}
+.footer-list{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+.footer-items{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer-text{
+   font-family: "Roboto";
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+letter-spacing: 1%;
+color: #FFFFFF; 
+opacity: 0.7;
+width: 207px;
+height: 47px;
+margin-bottom: 15px;
+}
+.footer-title{
+font-family: "Roboto";
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+margin-bottom: 15px;
+}
+.icons{
+    color: #F2CEDA;
+    margin-left: 5px;
+}
+.icons:hover{
+    transition: .3s ease;
+    color: #8b113a;
+    padding-right: 15px;
+}
+.footer-link{
+    font-family: "Roboto";
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+letter-spacing: 1%;
+color: #FFFFFF; 
+opacity: 0.7;
+}
+.footer-link:hover{
+    transition: .3s ease;
+    color: #8b113a;
+}
+.footer-email{
+ font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+opacity: 0.6;
+width: 150px;
+height: 50px;
+border-radius: 5px;
+border: none;
+padding: 10px;
+background: none;
+border: 2px solid #D64374 ;
+}
+.footer-send{
+   font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+width: 80px;
+height: 50px;
+background-color: #D64374; 
+border-radius: 5px;
+border: none;
+}
+.footer-send:hover{
+     border: #8b113a solid 1px;
+    transition: .3s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.footer-email:hover{
+    border: 2px solid #D64374 ;
+    transition: .3s ease;
+    background: #F2CEDA;
+    color: #8b113a;
+}
+.footer-link-name{
+    margin-left: 5px;
+}
